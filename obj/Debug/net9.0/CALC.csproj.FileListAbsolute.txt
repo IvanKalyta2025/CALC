@@ -1,0 +1,15 @@
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.AssemblyInfoInputs.cache
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.AssemblyInfo.cs
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.csproj.CoreCompileInputs.cache
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.sourcelink.json
+/Users/ivan/Desktop/CALC/bin/Debug/net9.0/CALC
+/Users/ivan/Desktop/CALC/bin/Debug/net9.0/CALC.deps.json
+/Users/ivan/Desktop/CALC/bin/Debug/net9.0/CALC.runtimeconfig.json
+/Users/ivan/Desktop/CALC/bin/Debug/net9.0/CALC.dll
+/Users/ivan/Desktop/CALC/bin/Debug/net9.0/CALC.pdb
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.dll
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/refint/CALC.dll
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.pdb
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/CALC.genruntimeconfig.cache
+/Users/ivan/Desktop/CALC/obj/Debug/net9.0/ref/CALC.dll
